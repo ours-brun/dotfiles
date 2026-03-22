@@ -1,0 +1,50 @@
+[window]
+startup_mode = "Maximized"
+
+[window.padding]
+x = 3
+y = 3
+
+[terminal.shell]
+program = "/usr/bin/zsh"
+args = ["-c","tmux attach -t main || tmux new-session -s main"]
+
+[colors.primary]
+background = "#2b2b2b"
+foreground = "#ffffff"
+
+[colors.normal]
+black   = "#1b1b1b"
+red     = "#fd7f7f"
+green   = "#5ecf8a"
+yellow  = "#f7e082"
+blue    = "#48d1e0"
+magenta = "#cf7cff"
+cyan    = "#48d1e0"
+white   = "#e1e1e1"
+
+[colors.bright]
+black   = "#4d4d4d"
+red     = "#ffa090"
+green   = "#5ecf8a"
+yellow  = "#f7e082"
+blue    = "#62b8e0"
+magenta = "#e78eff"
+cyan    = "#62b8e0"
+white   = "#ffffff"
+ 
+[mouse]
+bindings = [
+{ mouse = "Middle", action = "None" }
+]
+
+[[keyboard.bindings]]
+  key = "M"
+  mods = "Control|Shift"
+  chars = "\u001b[77;6u"
+
+[[keyboard.bindings]]
+  key = "N"
+  mods = "Control|Shift"
+  chars = "\u001b[78;6u"
+
